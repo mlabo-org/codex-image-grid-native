@@ -112,6 +112,14 @@ These hold for every call this skill makes, whichever engine draws.
   faint peach blush, rose-pink lips), no round red cheeks.
 - Camera and action: no low angle that looks up a skirt. Give a character one
   action per image; a separate task for each hand has produced a third arm.
+  Never rely on a camera-angle or pose label alone ("low angle", "from above",
+  "hug from behind"): pair the camera viewpoint with concrete visible facts—
+  foreground-vs-background scale (what looms large in front vs. looks small
+  further back), the surface revealed in the background (floor, ceiling, sky),
+  body orientation, hand placement, and face direction. When showing two or
+  more characters, state who is in front and who is behind (occlusion), and
+  describe each character's orientation, hands, and face visibility in separate
+  clauses rather than merging them into one sentence.
 - Laughing with tears (泣き笑い, 爆笑, 笑い泣き): describe the eye shape and the
   tear position, not the emotion: 「目をぎゅっと閉じて笑い、目尻に小さな涙の粒」
   plus the open laughing mouth. "Tears in the eyes" alone also comes back as
