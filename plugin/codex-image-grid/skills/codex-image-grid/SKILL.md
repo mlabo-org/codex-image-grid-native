@@ -116,10 +116,18 @@ These hold for every call this skill makes, whichever engine draws.
   "hug from behind"): pair the camera viewpoint with concrete visible facts—
   foreground-vs-background scale (what looms large in front vs. looks small
   further back), the surface revealed in the background (floor, ceiling, sky),
-  body orientation, hand placement, and face direction. When showing two or
-  more characters, state who is in front and who is behind (occlusion), and
-  describe each character's orientation, hands, and face visibility in separate
-  clauses rather than merging them into one sentence.
+  body orientation, hand placement, and face direction. Whenever body
+  orientation shifts away from front (from behind, side profile, looking back,
+  or wide full-body shots), also spell out visible vs. hidden extremity
+  surfaces so feet, knees, and hands are not pulled back toward a frontal
+  reference sheet (for example from behind: show only back-of-knee creases,
+  heel backs, and rear heel/ankle straps with ZERO visible toes, front straps,
+  or kneecaps, and natural inward thumb orientation), and always inspect
+  non-frontal/wide outputs at full resolution—never thumbnail/grid view alone—
+  to verify head-to-foot directional consistency before handoff. When showing
+  two or more characters, state who is in front and who is behind (occlusion),
+  and describe each character's orientation, hands, and face visibility in
+  separate clauses rather than merging them into one sentence.
 - Laughing with tears (泣き笑い, 爆笑, 笑い泣き): describe the eye shape and the
   tear position, not the emotion: 「目をぎゅっと閉じて笑い、目尻に小さな涙の粒」
   plus the open laughing mouth. "Tears in the eyes" alone also comes back as
